@@ -1,0 +1,28 @@
+{
+    "camera": {
+        "width": 1280,
+        "height": 720,
+        "device_id": 0
+    },
+    "line_settings": {
+        "color": [0, 140, 255],
+        "thickness": 5
+    },
+    "overlay": {
+        "rotation_degree_increment": 2,
+        "shield_size_multiplier": 3.0
+    },
+    "gesture": {
+        "pinch_threshold": 0.25
+    },
+    "colors": [
+        {"name": "Orange", "inner": "light_orange.png", "outer": "orange.png"},
+        {"name": "Red", "inner": "red.png", "outer": "dark_red.png"},
+        {"name": "Blue", "inner": "blue.png", "outer": "blue.png"},
+        {"name": "Dark Red", "inner": "dark_red.png", "outer": "red.png"},
+        {"name": "Light Orange", "inner": "light_orange.png", "outer": "light_orange.png"}
+    ],
+    "keybindings": {
+        "quit_key": "q"
+    }
+}
