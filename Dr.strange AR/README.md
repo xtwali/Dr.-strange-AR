@@ -1,5 +1,8 @@
 
-# 🪄 Doctor Strange AR Filter with Python, Mediapipe & OpenCV               made with❤️ ali khan
+# 🪄 Doctor Strange AR Filter with Python, Mediapipe & OpenCV               
+
+made with ali khan
+
 
 Welcome to the **Doctor Strange AR Filter** project, where mysticism meets technology! This project leverages **Python, Mediapipe, and OpenCV** to create an interactive augmented reality (AR) filter inspired by Doctor Strange's spell-casting effects. The filter overlays magical circles onto real-time video, reacting dynamically to hand gestures.
 
